@@ -10,7 +10,7 @@
 
 This RFC describes the _PyWPS_ Project Steering Committee (PSC) rules of engagement and decision making process for all aspects of the project.
 
-## Examples of PSC responsibilities:
+Examples of PSC responsibilities:
 
 * setting the overall development roadmap
 * technical standards and policies (coding conventions, etc.)
