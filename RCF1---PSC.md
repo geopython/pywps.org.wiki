@@ -1,10 +1,10 @@
 # RFC 1: Project Steering Committee Guidelines
 
-**date:** 2016-01-28
-**author:** Jachym Cepicky
-**contact:** jachym.cepicky gmail com
-**status:** draft
-**modified:** 2016-01-28
+* **date:** 2016-01-28
+* **author:** Jachym Cepicky
+* **contact:** jachym.cepicky gmail com
+* **status:** draft
+* **modified:** 2016-01-28
 
 ## Summary
 
@@ -30,11 +30,11 @@ RFCs can be drafted on the [pywps.org wiki](https://github.com/geopython/pywps.o
 
 Respondants may vote using the following rubric:
 
-*+1:* support the proposal and a willingness to support implementation
-*+0:* mild support, but has no effect
-*0:* no opinion, passing
-*-0:* mild disagreement, but has no effect
-*-1:* veto the proposal, but must provide clear reasoning and alternate approaches to resolving issues within the two days
+* *+1:* support the proposal and a willingness to support implementation
+* *+0:* mild support, but has no effect
+* *0:* no opinion, passing
+* *-0:* mild disagreement, but has no effect
+* *-1:* veto the proposal, but must provide clear reasoning and alternate approaches to resolving issues within the two days
 
 * Anyone can comment on proposals, but only PSC member votes will be counted
 * A proposal will be accepted if it receives +2 (including the author) and no vetoes (-1)
