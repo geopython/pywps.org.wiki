@@ -24,18 +24,16 @@ In brief the project team votes on proposals on [pywps-dev mailing list](https:/
 
 ## Detailed Process
 
-Proposals are written and submitted to the [pywps-dev mailing list](https://lists.osgeo.org/mailman/listinfo/pywps-dev) for discussion and voting, by anyone
-Proposals need to be available for review for a least two business days before a final decision can be made
-RFCs can be drafted on the [pywps.org wiki](https://github.com/geopython/pywps.org/wiki), and once voted on, cast on website at http://pywps.org/development/rfc/rfc-xxx.html
+* Proposals are written and submitted to the [pywps-dev mailing list](https://lists.osgeo.org/mailman/listinfo/pywps-dev) for discussion and voting, by anyone
+* Proposals need to be available for review for a least two business days before a final decision can be made
+* RFCs can be drafted on the [pywps.org wiki](https://github.com/geopython/pywps.org/wiki), and once voted on, cast on website at http://pywps.org/development/rfc/rfc-xxx.html
+* Respondants may vote using the following rubric:
 
-Respondants may vote using the following rubric:
-
-* *+1:* support the proposal and a willingness to support implementation
-* *+0:* mild support, but has no effect
-* *0:* no opinion, passing
-* *-0:* mild disagreement, but has no effect
-* *-1:* veto the proposal, but must provide clear reasoning and alternate approaches to resolving issues within the two days
-
+** *+1:* support the proposal and a willingness to support implementation
+** *+0:* mild support, but has no effect
+** *0:* no opinion, passing
+** *-0:* mild disagreement, but has no effect
+** *-1:* veto the proposal, but must provide clear reasoning and alternate approaches to resolving issues within the two days
 * Anyone can comment on proposals, but only PSC member votes will be counted
 * A proposal will be accepted if it receives +2 (including the author) and no vetoes (-1)
 * If a proposal is vetoed, and it cannot be revised to satisfy all parties, then it can be resubmitted for an override vote in which a majority of all eligible votes indicating +1 is sufficient to pass it. Note that this is a majority of all committee members, not just those who actively vote
