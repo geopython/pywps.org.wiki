@@ -8,7 +8,7 @@
 
 ## Attending
 
-#geopython at irc.freenode.net
+\#geopython at irc.freenode.net
 
 ...
 
