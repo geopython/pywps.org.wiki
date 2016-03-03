@@ -8,6 +8,8 @@
 
 ## Attending
 
+#geopython at irc.freenode.net
+
 ...
 
 ## Motions
