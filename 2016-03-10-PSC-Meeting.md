@@ -8,7 +8,7 @@
 
 ## Attending
 
-\#geopython at irc.freenode.net
+\#geopython at irc.freenode.net at http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=3&day=10&hour=15&min=0&sec=0&p1=250&p2=268&p3=3583&p4=2010&p5=204
 
 ...
 
